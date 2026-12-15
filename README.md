@@ -458,13 +458,13 @@ start-yarn.sh
 Create the HDFS input directory:
 
 ```bash
-hdfs dfs -mkdir -p /user/product_review_analytics/input
+hdfs dfs -mkdir -p /product_review_analytics/input
 ```
 
 Upload the Parquet files:
 
 ```bash
-hdfs dfs -put dataset/*.parquet /user/product_review_analytics/input/
+hdfs dfs -put dataset/*.parquet /product_review_analytics/input/
 ```
 
 The Spark script must use an HDFS path matching the configured dataset location.
